@@ -1,0 +1,655 @@
+{
+ "A": {
+  "rows": {
+   "Linear Regression": {
+    "Validation": {
+     "MAE": 0.4392574218620696,
+     "MSE": 2.687776258585241,
+     "RMSE": 1.6394438869888903,
+     "R\u00b2": 0.7840491762637587,
+     "Adjusted R\u00b2": 0.7795965819599187
+    },
+    "Test": {
+     "MAE": 0.4571126454886694,
+     "MSE": 3.5252692393580847,
+     "RMSE": 1.8775700358064102,
+     "R\u00b2": 0.7651048852263852,
+     "Adjusted R\u00b2": 0.7602666748294004
+    }
+   },
+   "KNN": {
+    "Validation": {
+     "MAE": 1.3372943827006911,
+     "MSE": 4.541957362979089,
+     "RMSE": 2.131186843751408,
+     "R\u00b2": 0.6350740018715313,
+     "Adjusted R\u00b2": 0.6275497544874391
+    },
+    "Test": {
+     "MAE": 1.3769381776723042,
+     "MSE": 5.9652072071076505,
+     "RMSE": 2.4423773678749257,
+     "R\u00b2": 0.6025273712662329,
+     "Adjusted R\u00b2": 0.5943404994076589
+    }
+   }
+  }
+ },
+ "B": {
+  "labels": [
+   "Apple",
+   "Cucumber",
+   "Orange",
+   "Raspberry",
+   "Blackberry"
+  ],
+  "rows": {
+   "Logistic Regression": {
+    "Validation": {
+     "Accuracy": 0.91875,
+     "Precision (macro)": 0.9273193473193473,
+     "Recall (macro)": 0.91875,
+     "F1 (macro)": 0.9176521860406115
+    },
+    "Test": {
+     "Accuracy": 0.6875,
+     "Precision (macro)": 0.7464637196849239,
+     "Recall (macro)": 0.6875,
+     "F1 (macro)": 0.6832063918178037
+    }
+   },
+   "KNN": {
+    "Validation": {
+     "Accuracy": 0.6875,
+     "Precision (macro)": 0.7673543777793979,
+     "Recall (macro)": 0.6875,
+     "F1 (macro)": 0.6386565853326451
+    },
+    "Test": {
+     "Accuracy": 0.73125,
+     "Precision (macro)": 0.739712289713158,
+     "Recall (macro)": 0.73125,
+     "F1 (macro)": 0.730498336667197
+    }
+   },
+   "Voting (LR+KNN)": {
+    "Validation": {
+     "Accuracy": 0.8375,
+     "Precision (macro)": 0.8813827133755663,
+     "Recall (macro)": 0.8375,
+     "F1 (macro)": 0.8276850431979023
+    },
+    "Test": {
+     "Accuracy": 0.7625,
+     "Precision (macro)": 0.7866130685424539,
+     "Recall (macro)": 0.7625,
+     "F1 (macro)": 0.7590139857842225
+    }
+   },
+   "K-Means": {
+    "Validation": {
+     "Accuracy": 0.48125,
+     "Precision (macro)": 0.44272151661608783,
+     "Recall (macro)": 0.48125,
+     "F1 (macro)": 0.37200989931903694
+    },
+    "Test": {
+     "Accuracy": 0.4375,
+     "Precision (macro)": 0.3542614825656356,
+     "Recall (macro)": 0.4375,
+     "F1 (macro)": 0.38212988743723375
+    }
+   }
+  },
+  "cm": {
+   "Logistic Regression": [
+    [
+     45,
+     0,
+     0,
+     0,
+     19
+    ],
+    [
+     3,
+     37,
+     4,
+     1,
+     19
+    ],
+    [
+     19,
+     18,
+     27,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     47,
+     17
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     64
+    ]
+   ],
+   "KNN": [
+    [
+     33,
+     7,
+     12,
+     5,
+     7
+    ],
+    [
+     0,
+     59,
+     2,
+     3,
+     0
+    ],
+    [
+     19,
+     0,
+     45,
+     0,
+     0
+    ],
+    [
+     12,
+     0,
+     0,
+     52,
+     0
+    ],
+    [
+     0,
+     18,
+     0,
+     1,
+     45
+    ]
+   ],
+   "Voting (LR+KNN)": [
+    [
+     44,
+     1,
+     1,
+     0,
+     18
+    ],
+    [
+     0,
+     53,
+     2,
+     3,
+     6
+    ],
+    [
+     19,
+     12,
+     33,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     56,
+     4
+    ],
+    [
+     0,
+     6,
+     0,
+     0,
+     58
+    ]
+   ],
+   "K-Means": [
+    [
+     0,
+     11,
+     29,
+     12,
+     12
+    ],
+    [
+     0,
+     17,
+     17,
+     21,
+     9
+    ],
+    [
+     0,
+     0,
+     64,
+     0,
+     0
+    ],
+    [
+     0,
+     46,
+     0,
+     18,
+     0
+    ],
+    [
+     0,
+     23,
+     0,
+     0,
+     41
+    ]
+   ]
+  },
+  "report": {
+   "Logistic Regression": {
+    "Apple": {
+     "precision": 0.6716417910447762,
+     "recall": 0.703125,
+     "f1-score": 0.6870229007633588,
+     "support": 64.0
+    },
+    "Cucumber": {
+     "precision": 0.6727272727272727,
+     "recall": 0.578125,
+     "f1-score": 0.6218487394957983,
+     "support": 64.0
+    },
+    "Orange": {
+     "precision": 0.8709677419354839,
+     "recall": 0.421875,
+     "f1-score": 0.5684210526315789,
+     "support": 64.0
+    },
+    "Raspberry": {
+     "precision": 0.9791666666666666,
+     "recall": 0.734375,
+     "f1-score": 0.8392857142857143,
+     "support": 64.0
+    },
+    "Blackberry": {
+     "precision": 0.5378151260504201,
+     "recall": 1.0,
+     "f1-score": 0.6994535519125683,
+     "support": 64.0
+    },
+    "accuracy": 0.6875,
+    "macro avg": {
+     "precision": 0.7464637196849239,
+     "recall": 0.6875,
+     "f1-score": 0.6832063918178037,
+     "support": 320.0
+    },
+    "weighted avg": {
+     "precision": 0.7464637196849239,
+     "recall": 0.6875,
+     "f1-score": 0.6832063918178037,
+     "support": 320.0
+    }
+   },
+   "KNN": {
+    "Apple": {
+     "precision": 0.515625,
+     "recall": 0.515625,
+     "f1-score": 0.515625,
+     "support": 64.0
+    },
+    "Cucumber": {
+     "precision": 0.7023809523809523,
+     "recall": 0.921875,
+     "f1-score": 0.7972972972972973,
+     "support": 64.0
+    },
+    "Orange": {
+     "precision": 0.7627118644067796,
+     "recall": 0.703125,
+     "f1-score": 0.7317073170731707,
+     "support": 64.0
+    },
+    "Raspberry": {
+     "precision": 0.8524590163934426,
+     "recall": 0.8125,
+     "f1-score": 0.832,
+     "support": 64.0
+    },
+    "Blackberry": {
+     "precision": 0.8653846153846154,
+     "recall": 0.703125,
+     "f1-score": 0.7758620689655172,
+     "support": 64.0
+    },
+    "accuracy": 0.73125,
+    "macro avg": {
+     "precision": 0.739712289713158,
+     "recall": 0.73125,
+     "f1-score": 0.730498336667197,
+     "support": 320.0
+    },
+    "weighted avg": {
+     "precision": 0.739712289713158,
+     "recall": 0.73125,
+     "f1-score": 0.730498336667197,
+     "support": 320.0
+    }
+   },
+   "Voting (LR+KNN)": {
+    "Apple": {
+     "precision": 0.6567164179104478,
+     "recall": 0.6875,
+     "f1-score": 0.6717557251908397,
+     "support": 64.0
+    },
+    "Cucumber": {
+     "precision": 0.7361111111111112,
+     "recall": 0.828125,
+     "f1-score": 0.7794117647058824,
+     "support": 64.0
+    },
+    "Orange": {
+     "precision": 0.9166666666666666,
+     "recall": 0.515625,
+     "f1-score": 0.66,
+     "support": 64.0
+    },
+    "Raspberry": {
+     "precision": 0.9491525423728814,
+     "recall": 0.875,
+     "f1-score": 0.9105691056910569,
+     "support": 64.0
+    },
+    "Blackberry": {
+     "precision": 0.6744186046511628,
+     "recall": 0.90625,
+     "f1-score": 0.7733333333333333,
+     "support": 64.0
+    },
+    "accuracy": 0.7625,
+    "macro avg": {
+     "precision": 0.7866130685424539,
+     "recall": 0.7625,
+     "f1-score": 0.7590139857842225,
+     "support": 320.0
+    },
+    "weighted avg": {
+     "precision": 0.7866130685424539,
+     "recall": 0.7625,
+     "f1-score": 0.7590139857842225,
+     "support": 320.0
+    }
+   },
+   "K-Means": {
+    "Apple": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1-score": 0.0,
+     "support": 64.0
+    },
+    "Cucumber": {
+     "precision": 0.17525773195876287,
+     "recall": 0.265625,
+     "f1-score": 0.2111801242236025,
+     "support": 64.0
+    },
+    "Orange": {
+     "precision": 0.5818181818181818,
+     "recall": 1.0,
+     "f1-score": 0.735632183908046,
+     "support": 64.0
+    },
+    "Raspberry": {
+     "precision": 0.35294117647058826,
+     "recall": 0.28125,
+     "f1-score": 0.3130434782608696,
+     "support": 64.0
+    },
+    "Blackberry": {
+     "precision": 0.6612903225806451,
+     "recall": 0.640625,
+     "f1-score": 0.6507936507936508,
+     "support": 64.0
+    },
+    "accuracy": 0.4375,
+    "macro avg": {
+     "precision": 0.3542614825656356,
+     "recall": 0.4375,
+     "f1-score": 0.38212988743723375,
+     "support": 320.0
+    },
+    "weighted avg": {
+     "precision": 0.3542614825656356,
+     "recall": 0.4375,
+     "f1-score": 0.38212988743723375,
+     "support": 320.0
+    }
+   }
+  },
+  "silhouette": [
+   0.06801702827215195,
+   0.03621620312333107
+  ],
+  "mapping": {
+   "0": "Orange",
+   "1": "Raspberry",
+   "2": "Cucumber",
+   "3": "Orange",
+   "4": "Blackberry"
+  }
+ },
+ "C": {
+  "labels": [
+   "Business",
+   "Entertainment",
+   "Politics",
+   "Sport",
+   "Tech"
+  ],
+  "rows": {
+   "Logistic Regression": {
+    "Validation": {
+     "Accuracy": 0.9820359281437125,
+     "Precision (macro)": 0.9820026967567952,
+     "Recall (macro)": 0.9809480598046841,
+     "F1 (macro)": 0.9813929573569314
+    },
+    "Test": {
+     "Accuracy": 0.9850299401197605,
+     "Precision (macro)": 0.9856153624919803,
+     "Recall (macro)": 0.9857561793045665,
+     "F1 (macro)": 0.9856427883644653
+    }
+   },
+   "Linear SVM": {
+    "Validation": {
+     "Accuracy": 0.9820359281437125,
+     "Precision (macro)": 0.9820026967567952,
+     "Recall (macro)": 0.9809480598046841,
+     "F1 (macro)": 0.9813929573569314
+    },
+    "Test": {
+     "Accuracy": 0.9820359281437125,
+     "Precision (macro)": 0.9823722626747482,
+     "Recall (macro)": 0.9831587767071639,
+     "F1 (macro)": 0.9827104351120403
+    }
+   }
+  },
+  "cm": {
+   "Logistic Regression": [
+    [
+     74,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     58,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     60,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     77,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     60
+    ]
+   ],
+   "Linear SVM": [
+    [
+     73,
+     0,
+     2,
+     1,
+     1
+    ],
+    [
+     0,
+     58,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     60,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     77,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     60
+    ]
+   ]
+  },
+  "report": {
+   "Logistic Regression": {
+    "Business": {
+     "precision": 0.9736842105263158,
+     "recall": 0.961038961038961,
+     "f1-score": 0.9673202614379085,
+     "support": 77.0
+    },
+    "Entertainment": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 58.0
+    },
+    "Politics": {
+     "precision": 0.9836065573770492,
+     "recall": 0.967741935483871,
+     "f1-score": 0.975609756097561,
+     "support": 62.0
+    },
+    "Sport": {
+     "precision": 0.9871794871794872,
+     "recall": 1.0,
+     "f1-score": 0.9935483870967742,
+     "support": 77.0
+    },
+    "Tech": {
+     "precision": 0.9836065573770492,
+     "recall": 1.0,
+     "f1-score": 0.9917355371900827,
+     "support": 60.0
+    },
+    "accuracy": 0.9850299401197605,
+    "macro avg": {
+     "precision": 0.9856153624919803,
+     "recall": 0.9857561793045665,
+     "f1-score": 0.9856427883644653,
+     "support": 334.0
+    },
+    "weighted avg": {
+     "precision": 0.9849895350998407,
+     "recall": 0.9850299401197605,
+     "f1-score": 0.9849665360677374,
+     "support": 334.0
+    }
+   },
+   "Linear SVM": {
+    "Business": {
+     "precision": 0.9733333333333334,
+     "recall": 0.948051948051948,
+     "f1-score": 0.9605263157894737,
+     "support": 77.0
+    },
+    "Entertainment": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 58.0
+    },
+    "Politics": {
+     "precision": 0.967741935483871,
+     "recall": 0.967741935483871,
+     "f1-score": 0.967741935483871,
+     "support": 62.0
+    },
+    "Sport": {
+     "precision": 0.9871794871794872,
+     "recall": 1.0,
+     "f1-score": 0.9935483870967742,
+     "support": 77.0
+    },
+    "Tech": {
+     "precision": 0.9836065573770492,
+     "recall": 1.0,
+     "f1-score": 0.9917355371900827,
+     "support": 60.0
+    },
+    "accuracy": 0.9820359281437125,
+    "macro avg": {
+     "precision": 0.9823722626747482,
+     "recall": 0.9831587767071639,
+     "f1-score": 0.9827104351120403,
+     "support": 334.0
+    },
+    "weighted avg": {
+     "precision": 0.9819637144374553,
+     "recall": 0.9820359281437125,
+     "f1-score": 0.9819397735139104,
+     "support": 334.0
+    }
+   }
+  }
+ }
+}
